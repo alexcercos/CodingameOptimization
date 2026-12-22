@@ -1,0 +1,16 @@
+#DDDDDD#UUU#DDD#UUU
+DDDDDDDD#U#DDDDD#U#
+DDDDDDDDD#DDDDDDD#D
+...................
+...................
+...................
+...................
+...................
+UU#DD#UUUUUUU#UUUUU
+U#DDDD#UUUUU#D#UUUU
+5
+2 3 D
+5 3 D
+13 3 D
+9 7 U
+17 7 U
